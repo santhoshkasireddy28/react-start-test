@@ -12,7 +12,7 @@ function App() {
     <h1 className="text-3xl font-bold underline">
       Hello world!
     </h1>
-    <p>Added new Course React</p>
+    <p>Added new Course React hosted easy now</p>
     </>
   )
 }
